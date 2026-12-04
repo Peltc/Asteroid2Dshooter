@@ -1,0 +1,2 @@
+clang *.c -o ShooterAsteroid glad/src/gl.c -Iglad/include -lglfw -lm -g
+./ShooterAsteroid
